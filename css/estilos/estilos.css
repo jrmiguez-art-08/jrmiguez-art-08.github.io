@@ -1,0 +1,102 @@
+
+
+/* =========================================
+  Parte 1: Propiedades de texto y fuente
+   ========================================= */
+.p1 {
+    font-style: italic;
+    text-align: right;
+    font-family: Arial, sans-serif;
+    color: #111111;
+}
+
+.p2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+.p3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120%;
+    color: #1a1a1a;
+}
+
+.p4 {
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    text-shadow: 3px 3px 3px #2e8b57;
+    color: #000000;
+}
+
+/* =========================================
+   Parte 2: Cajas (div) y enlaces
+   ========================================= */
+.contenedor {
+    display: inline-block;
+    vertical-align: top;
+    width: 400px;
+    height: 200px;
+    border-radius: 15px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    padding-top: 5px;
+}
+
+/* Colores de fondo de cada div */
+#caja1 {
+    background-color: #c2d18e;
+}
+
+#caja2 {
+    background-color: #8fd3c7;
+}
+
+#caja3 {
+    background-color: #c38fd3;
+}
+
+
+#caja1 a {
+    display: inline-block;
+    width: 100px;
+    height: 50px;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+
+#caja2 a {
+    display: block;
+    width: 100px;
+    height: 50px;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+
+.enlace1 {
+    background-color: #800000; 
+}
+
+.enlace2 {
+    background-color: #006400; 
+}
+
+.enlace3 {
+    background-color: #00008b; 
+}
+
+
+#caja3 a {
+    text-decoration: none;
+    color: white;
+    font-family: Georgia, serif;
+    margin-right: 5px;
+}
+
+#caja3 a:hover {
+    font-weight: bold;
+    color: #4b0082; 
+}

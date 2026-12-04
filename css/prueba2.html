@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>1.7. Tamaño en CSS</title>
+<style>
+.contenedor {
+height: 200px;
+background: #eee;
+}
+
+.bloque {
+background: salmon;
+max-width: 400px; /* Frena el ancho automático de bloque */
+height: 30%; /* Funciona porque el padre tiene 200px */
+width: 50%;
+}
+
+.linea {
+background: gold;
+width: 300px; /* El navegador lo ignora */
+}
+
+.linea-bloque {
+display: inline-block;
+background: lightgreen;
+width: 220px; /* Sí se aplica */
+min-height: 40px; /* Altura mínima asegurada */
+}
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+<div class="bloque">Bloque (ancho 100% hasta max-width)</div>
+<span class="linea">En línea (ignora width/height)</span>
+<a href="#" class="linea-bloque">Inline-block (sí acepta tamaño)</a>
+</div>
+
+</body>
+</html>
