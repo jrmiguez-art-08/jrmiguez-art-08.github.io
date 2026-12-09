@@ -1,0 +1,36 @@
+.caj1{
+background-image: url('img/cafe.jpg');
+height:200px;
+width: 200px;
+background-size: contain;
+background-position: center center;
+background-repeat: no-repeat;
+border-color:red;
+border-style:solid;
+border-width:1px;
+}
+
+.caj2{
+background-image: url('img/cafe2.png');
+height:200px;
+width: 200px;
+background-position: bottom;
+background-repeat: repeat-x;
+border-color:blue;
+border-style:solid;
+border-width:1px;
+}
+
+.caj3{
+background-image: url('img/cafe2.png');
+height:200px;
+width: 200px;
+background-position: right;
+background-repeat: repeat-y;
+border-color:green;
+border-style:solid;
+border-width:1px;
+
+
+
+}
