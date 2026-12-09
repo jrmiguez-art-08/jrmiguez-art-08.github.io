@@ -6,7 +6,7 @@ background-position: center center;
 background-repeat: no-repeat;
 border-color:red;
 border-style:solid;
-border-width:1px;
+border-width:3px;
 }
 
 .caj2{
@@ -17,7 +17,7 @@ background-position: bottom;
 background-repeat: repeat-x;
 border-color:blue;
 border-style:solid;
-border-width:1px;
+border-width:3px;
 }
 
 .caj3{
@@ -28,7 +28,7 @@ background-position: right;
 background-repeat: repeat-y;
 border-color:green;
 border-style:solid;
-border-width:1px;
+border-width:3px;
 
 
 
